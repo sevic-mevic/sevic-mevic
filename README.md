@@ -6,7 +6,7 @@ sevic-mevic/sevic-mevic** is a ✨ _special_ ✨ repository because its `README.
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on my voise asistant and mod for VOTV(multypleer)
-- 🌱 I’m currently learning c++ piton
+- 🌱 I’m currently learning c++ python
 - 👯 I’m looking to collaborate on シ A R V I
 - 🤔 I’m looking for help with シ A R V I
 - 💬 Ask me about work  
